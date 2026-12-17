@@ -1,4 +1,5 @@
 import './App.css'
+import Counter from './counter'
 import Hello from './Hello'
 
 function App() {
@@ -6,7 +7,7 @@ function App() {
   return (
     <>
       <Hello name="FUnny"/>
-      <button />
+      <Counter />
     </>
   )
 }
