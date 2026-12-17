@@ -36,3 +36,12 @@
 
 
 
+const FetchMyNewData = () => {
+    return (
+        <>
+            <p>Fetch My Data</p>
+        </>
+    )
+}
+
+export default FetchMyNewData;
