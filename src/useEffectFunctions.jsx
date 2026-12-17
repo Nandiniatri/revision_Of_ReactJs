@@ -1,9 +1,38 @@
-const ExampleCounter = () => {
-    return (
-        <>
+// import { useEffect } from "react";
 
-        </>
-    )
-}
+// const ExampleCounter = () => {
 
-export default ExampleCounter;
+//     useEffect(() => {
+
+//         return (
+//             console.log('component unmounted')
+//         )
+//     }, [])
+// }
+
+// export default ExampleCounter;
+
+
+
+
+// import { useEffect } from "react";
+
+// const ExampleCounter = () => {
+
+//     useEffect(() => {
+
+//         return () => {
+//             console.log("Component Unmounted");
+//         };
+
+//     }, []);
+
+//     return (
+//         <h1>Hello Nandini</h1>
+//     );
+// };
+
+// export default ExampleCounter;
+
+
+
