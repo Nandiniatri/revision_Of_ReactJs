@@ -9,7 +9,7 @@ const ParentComponent = () => {
 
     return (
         <>
-            <data.Provider>
+            <data.Provider value={name}>
                 <ChildA />
             </data.Provider>
         </>
@@ -18,3 +18,4 @@ const ParentComponent = () => {
 
 
 export default ParentComponent;
+export {data};

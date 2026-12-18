@@ -1,7 +1,10 @@
+import ChildB from "./childB";
+
 const ChildA = () => {
     return (
         <>
-            <h2>Child A</h2>
+            <p>Child A</p>
+            <ChildB />
         </>
     )
 }
