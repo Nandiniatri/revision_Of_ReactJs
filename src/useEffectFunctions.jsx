@@ -1,5 +1,7 @@
 // import { useEffect } from "react";
 
+import { useEffect, useState } from "react";
+
 // const ExampleCounter = () => {
 
 //     useEffect(() => {
@@ -37,9 +39,21 @@
 
 
 const FetchMyNewData = () => {
+
+    const [product , setProduct] = useState([]);
+
+    // const fetchData = 
+
+    useEffect(() => {
+        fetch("https://dummyjson.com/products")
+        .then(response => response.json())
+        .then(data => setProduct(data))
+
+    },[])
+
     return (
         <>
-            <p>Fetch My Data</p>
+            <h3>Fetch My Data , {'https://dummyjson.com/products'}</h3>
         </>
     )
 }
