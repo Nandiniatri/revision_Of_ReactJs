@@ -12,7 +12,9 @@ function App() {
       <Counter />
       <ExampleCounter /> */}
 
-      <FetchMyNewData />
+      {/* <FetchMyNewData /> */}
+
+      
     </>
   )
 }
