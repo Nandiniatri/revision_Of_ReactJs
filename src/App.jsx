@@ -1,5 +1,4 @@
 import './App.css'
-import ParentComp from './childTOParent'
 import Counter from './counter'
 import Hello from './Hello'
 import FetchMyNewData from './useEffectFunctions'
@@ -12,10 +11,7 @@ function App() {
       {/* <Hello name="FUNNY" />
       <Counter />
       <ExampleCounter /> */}
-
       {/* <FetchMyNewData /> */}
-
-      <ParentComp />
     </>
   )
 }
